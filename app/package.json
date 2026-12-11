@@ -13,7 +13,7 @@
     "@phosphor-icons/react": "^2.1.10",
     "@solana/web3.js": "^1.98.4",
     "framer-motion": "^12.38.0",
-    "next": "^16.3.0-canary.36",
+    "next": "^16.5.1",
     "qrcode": "^1.5.4",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -21,7 +21,7 @@
     "vaul": "^1.1.2"
   },
   "overrides": {
-    "axios": "1.16.0",
+    "axios": "1.22.0",
     "postcss": "8.5.10",
     "next": {
       "postcss": "8.5.10"
@@ -35,7 +35,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "^16.3.0-canary.36",
+    "eslint-config-next": "^16.5.1",
     "typescript": "^5"
   }
 }
